@@ -1,0 +1,50 @@
+body{
+    background: linear-gradient(90deg, #e65d5d 0%, #212847 100%);
+}
+
+.title{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+}
+
+#header-1{
+    font-size: 45px;
+}
+
+#instruction{
+    font-size: x-large;
+}
+
+#temporizador{
+    width: 200px;
+    height: 200px;
+    margin: 40px auto;
+    text-align: center;
+    border: 6px solid #0bf5af;
+    border-radius: 50%;
+}
+
+#timer{
+    font-size: 3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: aliceblue;
+}
+
+#start-button{
+    background-color: transparent;
+    color: antiquewhite;
+    border-radius: 40%;
+    letter-spacing: 1px;
+    cursor: pointer;
+}   
+
+#reset-button{
+    height: 30px;
+    margin-top: 400px;
+    margin-left: auto;
+    margin-right: 2px;
+    display: block;
+    background-color: #e65d5d;
+    border-radius: 20%;
+    cursor: pointer;
+}
